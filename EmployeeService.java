@@ -41,7 +41,12 @@ public ArrayList<EmployeeEntity> viewEmployeeByName(String name){
     return al;
 }
 
-//Remove employee task
+public void deleteEmployee(int id)
+{
+
+   for()
+    
+}
 
 //Update employee
 public void updateEmployee(EmployeeEntity employee){
@@ -53,12 +58,5 @@ public void updateEmployee(EmployeeEntity employee){
         }
     }
 }
-
-
-
-
-                  
-
-
 
 }
