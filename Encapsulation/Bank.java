@@ -12,22 +12,34 @@ class BankDetails
      
      else
      {
-       System.out.println("Operation Failed !!! \nInvalid Amount");
+       System.out.println("Operation Failed !!! Invalid Amount");
      }
    }
    
    public void Withdraw(int value)
    {
-      if(value<=balance)
+      if(value<0 )
       {
-          System.out.println("Withdraw Successfull!!");
-          balance -= value;
+      
+      System.out.println("Amount Should not be Negative");
       }
       
-      else
+      else 
       {
+          if(value<=balance)
+          {
+          System.out.println("Withdraw Successfull!!");
+          balance -= value;
+          }
+          
+          else
+         {
          System.out.println("Insufficient Balance");
+         }
       }
+      
+      
+      
    }
    
    public double getBalance()
@@ -44,10 +56,10 @@ public class Bank
    {
    BankDetails b1=new BankDetails();
    System.out.println(b1.getBalance());
+   b1.Deposit(-9000);
    b1.Deposit(9000);
    System.out.println(b1.getBalance());
-   b1.Withdraw(6000);
-   System.out.println(b1.getBalance());
+   b1.Withdraw(-6000);
    b1.Withdraw(4500);
    System.out.println(b1.getBalance());
    
